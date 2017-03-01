@@ -3,8 +3,7 @@
 Under Construction, Pardon our appearance!!!
 
 ## App name
-
-## Hong Kong Pong
+### Hong Kong Pong
 
 ## Team
 (Pictures coming soon)
