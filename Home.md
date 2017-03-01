@@ -7,19 +7,11 @@
 ## Hong Kong Pong
 
 ## Team
--Product Owner
+-Product Owner:RajKieran Basu
 
-RajKieran Basu
+-Scrum Master:Hayden McClure
 
--Scrum Master
-
-Hayden McClure
-
--Content Manager(s)
-
-Kasey Carratala
-
-Taline Torossian
+-Content Manager(s):Kasey Carratala/Taline Torossian
 
 ## Description
 
@@ -45,10 +37,7 @@ Taline Torossian
 
 ## Communications
 
-Slack
-
-Skype
-
-Google Drive
-
-Tools
+* Slack
+* Skype
+* Google Drive
+* Tools
