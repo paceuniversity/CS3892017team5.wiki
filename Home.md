@@ -6,7 +6,9 @@ App name
 
 Team
 -Product Owner:RajKieran Basu
+
 -Scrum Master:Hayden McClure
+
 -Content Manager(s):Kasey Carratala/Taline Torossian
 
 Description
