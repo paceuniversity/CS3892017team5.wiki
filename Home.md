@@ -7,11 +7,14 @@ Welcome to the CS3892017 Team5 wiki!
 Hong Kong Pong
 
 **Team**
--Product Owner:RajKieran Basu
+-Product Owner
+RajKieran Basu
 
--Scrum Master:Hayden McClure
+-Scrum Master
+Hayden McClure
 
--Content Manager(s):Kasey Carratala/Taline Torossian
+-Content Manager(s)
+Kasey Carratala/Taline Torossian
 
 **Description**
 
