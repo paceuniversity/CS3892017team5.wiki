@@ -3,6 +3,7 @@ Welcome to the CS3892017 Team5 wiki!
 (Still being edited), we have until 11:59 PM!!!
 
 App name
+
 Hong Kong Pong
 
 Team
@@ -15,7 +16,8 @@ Team
 Description
 
 Idea Proposal
-https://docs.google.com/document/d/1erlk9jA2AWh9ZWWyJeJJnGDoA1o7L0okpPSE8d8TlZ0/edit?usp=sharing
+
+[Idea](https://docs.google.com/document/d/1erlk9jA2AWh9ZWWyJeJJnGDoA1o7L0okpPSE8d8TlZ0/edit?usp=sharing)
 
 Calendar
 
