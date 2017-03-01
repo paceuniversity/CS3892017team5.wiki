@@ -7,10 +7,11 @@ Under Construction, Pardon our appearance!!!
 ## Hong Kong Pong
 
 ## Team
+(Pictures coming soon)
 * Product Owner:RajKieran Basu rb85990p@pace.edu
 * Scrum Master:Hayden McClure hm50487n@pace.edu
 * Content Manager(s):Kasey Carratala kc20629p@pace.edu /Taline (TBD)
-* Firebase Expert / Developper: Taline Torossian /Kasey (TBD)
+* Firebase Expert / Developper: Taline Torossian tt06390n@pace.edy /Kasey (TBD)
 
 ## Description
 
