@@ -1,14 +1,14 @@
 # Welcome to the CS 389 2017 Team5 Wiki!
 
-(Still being edited), we have until 11:59 PM!!!
+Under Construction, Pardon our appearance!!!
 
 ## App name
 
 ## Hong Kong Pong
 
 ## Team
-* Product Owner:RajKieran Basu
-* Scrum Master:Hayden McClure
+* Product Owner:RajKieran Basu rb85990p@pace.edu
+* Scrum Master:Hayden McClure hm50487n@pace.edu
 * Content Manager(s):Kasey Carratala/Taline Torossian
 * Firebase / Developper: TBA
 
