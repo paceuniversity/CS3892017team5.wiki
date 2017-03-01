@@ -5,6 +5,9 @@ Welcome to the CS3892017 Team5 wiki!
 App name
 
 Team
+-Product Owner:RajKieran Basu
+-Scrum Master:Hayden McClure
+-Content Manager(s):Kasey Carratala/Taline Torossian
 
 Description
 
