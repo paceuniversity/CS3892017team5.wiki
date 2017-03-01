@@ -37,4 +37,10 @@ Process description
 
 Communications
 
+Slack
+
+Skype
+
+Google Drive
+
 Tools
