@@ -9,8 +9,8 @@ Under Construction, Pardon our appearance!!!
 ## Team
 * Product Owner:RajKieran Basu rb85990p@pace.edu
 * Scrum Master:Hayden McClure hm50487n@pace.edu
-* Content Manager(s):Kasey Carratala/Taline Torossian
-* Firebase / Developper: TBA
+* Content Manager(s):Kasey Carratala kc20629p@pace.edu /Taline (TBD)
+* Firebase Expert / Developper: Taline Torossian /Kasey (TBD)
 
 ## Description
 
