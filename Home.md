@@ -1,48 +1,41 @@
-Welcome to the CS3892017 Team5 wiki!
+# Welcome to the CS 389 2017 Team5 Wiki!
 
 (Still being edited), we have until 11:59 PM!!!
 
-**App name**
+## App name
 
-Hong Kong Pong
+## Hong Kong Pong
 
-**Team**
+## Team
+-Product Owner:RajKieran Basu
 
--Product Owner
+-Scrum Master:Hayden McClure
 
-RajKieran Basu
+-Content Manager(s):Kasey Carratala/Taline Torossian
 
--Scrum Master
+## Description
 
-Hayden McClure
-
--Content Manager(s)
-
-Kasey Carratala/Taline Torossian
-
-**Description**
-
-**Idea Proposal**
+## Idea Proposal
 
 [Idea](https://docs.google.com/document/d/1erlk9jA2AWh9ZWWyJeJJnGDoA1o7L0okpPSE8d8TlZ0/edit?usp=sharing)
 
-**Calendar**
+## Calendar
 
-**Product Backlog**
+## Product Backlog
 
-**Architecture & Design**
+## Architecture & Design
 
-**Content**
+## Content
 
-**Sprint 1**
+## Sprint 1
 
-**Sprint 2**
+## Sprint 2
 
-**Sprint 3**
+## Sprint 3
 
-**Process description**
+## Process description
 
-**Communications**
+## Communications
 
 Slack
 
