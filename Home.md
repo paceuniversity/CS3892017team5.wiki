@@ -25,6 +25,7 @@ Under Construction, Pardon our appearance!!!
 
 ## Product Backlog
 
+[Link to Product Backlog](https://docs.google.com/spreadsheets/d/1plbCSzkC4GEARhqnv5hMnkXt5a-XdffuRg6srmeXPC8/edit?usp=sharing)
 ## Architecture & Design
 
 ## Content
