@@ -28,10 +28,8 @@ Under Construction, Pardon our appearance!!!
 [Link to Design Requirements] (https://docs.google.com/document/d/1jsSpP49GdB0ypstANuYpjcLCLWMJ2b3lHC0sDuSyn4k/edit?usp=sharing)
 
 [Link to Product Backlog](https://docs.google.com/spreadsheets/d/1plbCSzkC4GEARhqnv5hMnkXt5a-XdffuRg6srmeXPC8/edit?usp=sharing)
+
 ## Architecture & Design
-
-![](http://i.imgur.com/N6PedSI.jpg)
-
 
 ## Content
 
