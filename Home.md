@@ -25,13 +25,13 @@ Under Construction, Pardon our appearance!!!
 
 ## Product Backlog
 
-[Link to Design Requirements] (https://docs.google.com/document/d/1jsSpP49GdB0ypstANuYpjcLCLWMJ2b3lHC0sDuSyn4k/edit?usp=sharing)
+[Link to Design Requirements](https://docs.google.com/document/d/1jsSpP49GdB0ypstANuYpjcLCLWMJ2b3lHC0sDuSyn4k/edit?usp=sharing)
 
 [Link to Product Backlog](https://docs.google.com/spreadsheets/d/1plbCSzkC4GEARhqnv5hMnkXt5a-XdffuRg6srmeXPC8/edit?usp=sharing)
 
 ## Architecture & Design
 
-[Link to Architecture & Design First Sketch] (https://drive.google.com/file/d/0BwrFuQjEH027ZHY4U0pKakxPNFk/view?usp=sharing)
+[Link to Architecture & Design First Sketch](https://drive.google.com/file/d/0BwrFuQjEH027ZHY4U0pKakxPNFk/view?usp=sharing)
 
 ## Content
 
