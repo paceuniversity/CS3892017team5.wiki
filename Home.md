@@ -31,8 +31,7 @@ Under Construction, Pardon our appearance!!!
 
 ## Architecture & Design
 
-[Link to Architecture & Design First Sketch]
-(https://drive.google.com/file/d/0BwrFuQjEH027ZHY4U0pKakxPNFk/view?usp=sharing)
+[Link to Architecture & Design First Sketch] (https://drive.google.com/file/d/0BwrFuQjEH027ZHY4U0pKakxPNFk/view?usp=sharing)
 
 ## Content
 
