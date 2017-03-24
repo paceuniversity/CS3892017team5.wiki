@@ -37,6 +37,9 @@ Under Construction, Pardon our appearance!!!
 
 ## Sprint 1
 
+Planned Velocity: 43
+User Stories: US4, US6, US14, US21, US25, US26, US31, US32, US33, US35, US36, US38
+
 ## Sprint 2
 
 ## Sprint 3
