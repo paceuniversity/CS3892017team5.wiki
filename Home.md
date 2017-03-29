@@ -42,6 +42,7 @@ Planned Velocity: 43
 User Stories: US4, US6, US14, US21, US25, US26, US31, US32, US33, US35, US36, US37, US38
 
 [Scrum #1](https://docs.google.com/document/d/1ZAHkMWkAxRfHRvnoYghf4f2GNCkbC0nF21EhtyC7pXA/edit?usp=sharing)
+
 [Scrum #2](https://docs.google.com/document/d/11vuW0i-iZIZLtiUw_TwnrCidNScPBx-uWJSRJXgHmmc/edit?usp=sharing)
 
 ## Sprint 2
