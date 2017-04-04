@@ -37,15 +37,27 @@ Under Construction, Pardon our appearance!!!
 
 ## Sprint 1
 
-Planned Velocity: 43
+**Sprint Goal:**  
+Planned Velocity: 43   
+User Stories: 13  
+1. US4 - Touch Controls - 4 - Raj
+2. US6 - Main Menu Scene - 3 - Hayden
+3. US14 - Display for Objective - 3 - Hayden
+4. US21 - Level Selection Scene - 3 - Hayden
+5. US25 - Narrative for Level 1 - 3 - Kasey
+6. US26 - Splash Screen - 2 - Hayden / Taline
+7. US31 - Core Gameplay Scene for Development - 1 - Raj
+8. US32 - Objects for Core Gameplay - 5 - Raj / Kasey
+9. US33 - Placed Objects for Level 1 Gameplay - 3 - Raj / Hayden
+10. US35 - Art for Level 1 Urban Background Scene - 3 - Taline
+11. US36 - Art for Main Menu - 4 - Taline
+12. US37 - Art for Level 1 Selection - 4 - Taline
+13. US38 - Sound Selection - 2 - Taline
 
-User Stories: US4, US6, US14, US21, US25, US26, US31, US32, US33, US35, US36, US37, US38
-
-[Scrum #1](https://docs.google.com/document/d/1ZAHkMWkAxRfHRvnoYghf4f2GNCkbC0nF21EhtyC7pXA/edit?usp=sharing)
-
-[Scrum #2](https://docs.google.com/document/d/11vuW0i-iZIZLtiUw_TwnrCidNScPBx-uWJSRJXgHmmc/edit?usp=sharing)
-
-[Scrum #3](https://docs.google.com/document/d/1ms8vMWQRFZGhTdfzOAoT5GK6pWri7_1GIhoWBWjCTnU/edit?usp=sharing)
+**Scrum Logs:**  
+[Scrum #1](https://docs.google.com/document/d/1ZAHkMWkAxRfHRvnoYghf4f2GNCkbC0nF21EhtyC7pXA/edit?usp=sharing)  
+[Scrum #2](https://docs.google.com/document/d/11vuW0i-iZIZLtiUw_TwnrCidNScPBx-uWJSRJXgHmmc/edit?usp=sharing)  
+[Scrum #3](https://docs.google.com/document/d/1ms8vMWQRFZGhTdfzOAoT5GK6pWri7_1GIhoWBWjCTnU/edit?usp=sharing)  
 
 ## Sprint 2
 
