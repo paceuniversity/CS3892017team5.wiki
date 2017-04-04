@@ -3,7 +3,7 @@
 Under Construction, Pardon our appearance!!!
 
 ## App name
-### Hong Kong Pong
+### Yusan
 
 ## Team
 (Pictures coming soon)
@@ -13,25 +13,25 @@ Under Construction, Pardon our appearance!!!
 * Developer: Taline Torossian tt06390n@pace.edu 
 
 ## Description
-* Hong Kong Pong is a storytelling / exploration game for iOS, which incorporates aspects of Chinese history and culture into it’s narrative. It is a 2D platformer which follows the events that transpired in 2014-2015 in Hong Kong; when mass protests were being held against the Chinese government. During this time, known as the Umbrella Movement, many young people within China engaged in fierce political activism, and yet people outside of China still carry misconceptions about the state of Chinese politics. This game attempts to educate the player according to our telling of the Movement, and keep the experience fun and compelling.
+* Yusan is a storytelling / exploration game for iOS, which incorporates aspects of Chinese history and culture into it’s narrative. It is a 2D platformer which follows the events that transpired in 2014-2015 in Hong Kong; when mass protests were being held against the Chinese government. During this time, known as the Umbrella Movement, many young people within China engaged in fierce political activism, and yet people outside of China still carry misconceptions about the state of Chinese politics. This game attempts to educate the player according to our telling of the Movement, and keep the experience fun and compelling.
 
 ## Idea Proposal
 
-[Link to Idea Proposal](https://docs.google.com/document/d/1erlk9jA2AWh9ZWWyJeJJnGDoA1o7L0okpPSE8d8TlZ0/edit?usp=sharing)
+[Idea Proposal](https://docs.google.com/document/d/1erlk9jA2AWh9ZWWyJeJJnGDoA1o7L0okpPSE8d8TlZ0/edit?usp=sharing)
 
 ## Calendar
 
-[Link to Calendar](https://calendar.google.com/calendar/embed?src=9u0drlavga9hcdbi91q3opo59k%40group.calendar.google.com&ctz=America/New_York)
+[Calendar](https://calendar.google.com/calendar/embed?src=9u0drlavga9hcdbi91q3opo59k%40group.calendar.google.com&ctz=America/New_York)
 
 ## Product Backlog
 
-[Link to Design Requirements](https://docs.google.com/document/d/1jsSpP49GdB0ypstANuYpjcLCLWMJ2b3lHC0sDuSyn4k/edit?usp=sharing)
+[Design Requirements](https://docs.google.com/document/d/1jsSpP49GdB0ypstANuYpjcLCLWMJ2b3lHC0sDuSyn4k/edit?usp=sharing)
 
-[Link to Product Backlog](https://docs.google.com/spreadsheets/d/1plbCSzkC4GEARhqnv5hMnkXt5a-XdffuRg6srmeXPC8/edit?usp=sharing)
+[Product Backlog](https://docs.google.com/spreadsheets/d/1plbCSzkC4GEARhqnv5hMnkXt5a-XdffuRg6srmeXPC8/edit?usp=sharing)
 
 ## Architecture & Design
 
-[Link to Architecture & Design First Sketch](https://drive.google.com/file/d/0BwrFuQjEH027ZHY4U0pKakxPNFk/view?usp=sharing)
+[Architecture & Design First Sketch](https://drive.google.com/file/d/0BwrFuQjEH027ZHY4U0pKakxPNFk/view?usp=sharing)
 
 ## Content
 
