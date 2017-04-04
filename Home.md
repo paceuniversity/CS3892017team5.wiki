@@ -38,7 +38,7 @@ Under Construction, Pardon our appearance!!!
 ## Sprint 1
 
 **Sprint Goal:**  
-Planned Velocity: 43   
+Planned Velocity: 40   
 User Stories: 13  
 1. US4 - Touch Controls - 4 - Raj
 2. US6 - Main Menu Scene - 3 - Hayden
