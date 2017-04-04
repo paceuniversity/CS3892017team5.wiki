@@ -45,6 +45,8 @@ User Stories: US4, US6, US14, US21, US25, US26, US31, US32, US33, US35, US36, US
 
 [Scrum #2](https://docs.google.com/document/d/11vuW0i-iZIZLtiUw_TwnrCidNScPBx-uWJSRJXgHmmc/edit?usp=sharing)
 
+[Scrum #3](https://docs.google.com/document/d/1ms8vMWQRFZGhTdfzOAoT5GK6pWri7_1GIhoWBWjCTnU/edit?usp=sharing)
+
 ## Sprint 2
 
 ## Sprint 3
