@@ -57,9 +57,9 @@ User Stories Implemented (**Bolded Below**): 3
 13. US38 - Sound Selection - 2 - Taline
 
 **Scrum Logs:**  
-[Scrum #1](https://docs.google.com/document/d/1ZAHkMWkAxRfHRvnoYghf4f2GNCkbC0nF21EhtyC7pXA/edit?usp=sharing)  
-[Scrum #2](https://docs.google.com/document/d/11vuW0i-iZIZLtiUw_TwnrCidNScPBx-uWJSRJXgHmmc/edit?usp=sharing)  
-[Scrum #3](https://docs.google.com/document/d/1ms8vMWQRFZGhTdfzOAoT5GK6pWri7_1GIhoWBWjCTnU/edit?usp=sharing)  
+[Scrum #1 03-27-2017](https://docs.google.com/document/d/1ZAHkMWkAxRfHRvnoYghf4f2GNCkbC0nF21EhtyC7pXA/edit?usp=sharing)  
+[Scrum #2 03-29-2017](https://docs.google.com/document/d/11vuW0i-iZIZLtiUw_TwnrCidNScPBx-uWJSRJXgHmmc/edit?usp=sharing)  
+[Scrum #3 04-03-2017](https://docs.google.com/document/d/1ms8vMWQRFZGhTdfzOAoT5GK6pWri7_1GIhoWBWjCTnU/edit?usp=sharing)  
 
 ## Sprint 2
 
