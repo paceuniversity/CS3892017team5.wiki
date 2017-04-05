@@ -68,7 +68,7 @@ The team needs to start using GitHub properly and managing branches, code you co
 
 **What should the team stop doing?**
 
-The team should stop procrastinating and being indecisive.  
+The team should stop procrastinating and being indecisive. We need to stop creating situation in which people are held-up by dependencies.  
 
 **What should the team continue doing?**  
 
@@ -76,7 +76,7 @@ The team should continue with the Daily Scrums and being honest about what we ac
 
 **Screenshots and Video:**  
 [Sprint 1 Screenshot Folder](https://drive.google.com/open?id=0B7yG0pbguqRHTV9feWdzNExJVVk)  
-Video Coming Soon, Need to Deal with Merge Conflicts
+[Video of Sprint 1 Demo](https://drive.google.com/open?id=0B9umS0xf4c9gLXpDZHNlQ3h5eDQ)
 
 ## Sprint 2
 
