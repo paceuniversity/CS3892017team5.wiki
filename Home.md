@@ -61,6 +61,14 @@ User Stories Implemented (**Bolded Below**): 3
 [Scrum #2 03-29-2017](https://docs.google.com/document/d/11vuW0i-iZIZLtiUw_TwnrCidNScPBx-uWJSRJXgHmmc/edit?usp=sharing)  
 [Scrum #3 04-03-2017](https://docs.google.com/document/d/1ms8vMWQRFZGhTdfzOAoT5GK6pWri7_1GIhoWBWjCTnU/edit?usp=sharing)  
 
+**Sprint Retrospective:**
+What should the team start doing?  
+The team needs to start using GitHub properly and managing branches, code you commit should compile. We need to start communicating better, we should have Slack updates everyday. This is an idea we had at our last Scrum. Starting a channel on Slack for this might help the team focus on these updates.
+What should the team stop doing?  
+The team should stop procrastinating and being indecisive.  
+What should the team continue doing?  
+The team should continue with the Daily Scrums and being honest about what we accomplish. 
+
 **Screenshots and Video:**  
 [Sprint 1 Screenshot Folder](https://drive.google.com/open?id=0B7yG0pbguqRHTV9feWdzNExJVVk)  
 Video Coming Soon, Need to Deal with Merge Conflicts
