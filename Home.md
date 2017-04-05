@@ -68,7 +68,9 @@ The team needs to start using GitHub properly and managing branches, code you co
 
 **What should the team stop doing?**
 
-The team should stop procrastinating and being indecisive. We need to stop creating situation in which people are held-up by dependencies.  
+The team should stop procrastinating and being indecisive. We need to stop creating situation in which people are held-up by dependencies. 
+Creating more realistic Sprint goals in choosing the amount of User Stories to be implemented.
+ 
 
 **What should the team continue doing?**  
 
