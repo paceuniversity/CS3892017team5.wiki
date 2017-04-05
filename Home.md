@@ -61,6 +61,10 @@ User Stories Implemented (**Bolded Below**): 3
 [Scrum #2 03-29-2017](https://docs.google.com/document/d/11vuW0i-iZIZLtiUw_TwnrCidNScPBx-uWJSRJXgHmmc/edit?usp=sharing)  
 [Scrum #3 04-03-2017](https://docs.google.com/document/d/1ms8vMWQRFZGhTdfzOAoT5GK6pWri7_1GIhoWBWjCTnU/edit?usp=sharing)  
 
+**Screenshots and Video:**  
+[Sprint 1 Screenshot Folder](https://drive.google.com/open?id=0B7yG0pbguqRHTV9feWdzNExJVVk)
+Video Coming Soon, Need to Deal with Merge Conflicts
+
 ## Sprint 2
 
 ## Sprint 3
