@@ -39,7 +39,9 @@ Under Construction, Pardon our appearance!!!
 
 **Sprint Goal:**  
 Planned Velocity: 40   
-User Stories: 13  
+User Stories Planned: 13  
+Actual Velocity: XX  
+User Stories Implemented(**Bolded Below**): XX  
 1. US4 - Touch Controls - 4 - Raj
 2. US6 - Main Menu Scene - 3 - Hayden
 3. US14 - Display for Objective - 3 - Hayden
