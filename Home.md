@@ -40,19 +40,19 @@ Under Construction, Pardon our appearance!!!
 **Sprint Goal:**  
 Planned Velocity: 40   
 User Stories Planned: 13  
-Actual Velocity: XX  
-User Stories Implemented(**Bolded Below**): XX  
+Actual Velocity: 10  
+User Stories Implemented (**Bolded Below**): 3  
 1. US4 - Touch Controls - 4 - Raj
 2. US6 - Main Menu Scene - 3 - Hayden
 3. US14 - Display for Objective - 3 - Hayden
 4. US21 - Level Selection Scene - 3 - Hayden
-5. US25 - Narrative for Level 1 - 3 - Kasey
-6. US26 - Splash Screen - 2 - Hayden / Taline
+5. **US25 - Narrative for Level 1 - 3 - Kasey**
+6. **US26 - Splash Screen - 2 - Hayden / Taline**
 7. US31 - Core Gameplay Scene for Development - 1 - Raj
 8. US32 - Objects for Core Gameplay - 5 - Raj / Kasey
 9. US33 - Placed Objects for Level 1 Gameplay - 3 - Raj / Hayden
 10. US35 - Art for Level 1 Urban Background Scene - 3 - Taline
-11. US36 - Art for Main Menu - 4 - Taline
+11. **US36 - Art for Main Menu - 4 - Taline**
 12. US37 - Art for Level 1 Selection - 4 - Taline
 13. US38 - Sound Selection - 2 - Taline
 
