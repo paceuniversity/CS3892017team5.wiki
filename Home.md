@@ -80,6 +80,9 @@ The team should continue with the Daily Scrums and being honest about what we ac
 [Sprint 1 Screenshot Folder](https://drive.google.com/open?id=0B7yG0pbguqRHTV9feWdzNExJVVk)  
 [Video of Sprint 1 Demo](https://drive.google.com/open?id=0B9umS0xf4c9gNVZwZGhOX2pEQkE)
 
+**Graphs and Burndown Chart:**  
+These are currently missing, they will be added tomorrow, 04/06/2017. Sprint 2 Planning was prioritized.
+
 ## Sprint 2
 
 **Sprint Goal:**  
