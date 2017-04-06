@@ -82,6 +82,14 @@ The team should continue with the Daily Scrums and being honest about what we ac
 
 ## Sprint 2
 
+**Sprint Goal: (Not Yet Final)**  
+Planned Velocity: 13   
+User Stories Planned: 4  
+1. US4 - Touch Controls - 4 - Raj
+2. US6 - Main Menu Scene - 3 - Hayden
+3. US33 - Placed Objects for Level 1 Gameplay - 3 - Kasey
+4. US35 - Art for Level 1 Urban Background Scene - 3 - Taline
+
 ## Sprint 3
 
 ## Process description
