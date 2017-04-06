@@ -82,13 +82,17 @@ The team should continue with the Daily Scrums and being honest about what we ac
 
 ## Sprint 2
 
-**Sprint Goal: (Not Yet Final)**  
-Planned Velocity: 13   
+**Sprint Goal:**  
+Planned Velocity: 13 (17) [See Note]   
 User Stories Planned: 4  
 1. US4 - Touch Controls - 4 - Raj
 2. US6 - Main Menu Scene - 3 - Hayden
 3. US33 - Placed Objects for Level 1 Gameplay - 3 - Kasey
 4. US35 - Art for Level 1 Urban Background Scene - 3 - Taline
+5. US42 - Working Git Hub Repository - 2 - Hayden et al.
+6. US43 - Test Flight and Developer Signing - 2 - Hayden
+
+Note: As per Scrum, our planned velocity should be about 12 or 13 because that was the actual velocity for Sprint 1. However, it is 17 due to the introduction of two critical non functional requirements.
 
 ## Sprint 3
 
