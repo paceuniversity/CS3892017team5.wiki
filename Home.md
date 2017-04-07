@@ -83,7 +83,7 @@ The team should continue with the Daily Scrums and being honest about what we ac
 **Graphs and Burndown Chart:**  
 Git Hub Graphs:
 
-![Graphs](https://drive.google.com/open?id=0BwrFuQjEH027MWlpX3NaYXJGMDQ)
+[Graphs](https://drive.google.com/open?id=0BwrFuQjEH027MWlpX3NaYXJGMDQ)
 
 ## Sprint 2
 
