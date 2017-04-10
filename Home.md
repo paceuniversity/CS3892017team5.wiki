@@ -97,6 +97,9 @@ User Stories Planned: 4
 
 Note: As per Scrum, our planned velocity should be about 12 or 13 because that was the actual velocity for Sprint 1. However, it is 17 due to the introduction of two critical non functional requirements.
 
+**Scrum Logs:**  
+[Scrum #4 04-10-2017](https://docs.google.com/document/d/1qcKRGnKcmyswHJBoGjWBFX4nccBUXSLiF_6c2wjyARM/edit?usp=sharing)
+
 ## Sprint 3
 
 ## Process description
