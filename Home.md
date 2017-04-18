@@ -81,7 +81,7 @@ The team should continue with the Daily Scrums and being honest about what we ac
 [Video of Sprint 1 Demo](https://drive.google.com/open?id=0B9umS0xf4c9gNVZwZGhOX2pEQkE)
 
 **Graphs and Burndown Chart:**  
-[Git Hub Graphs](https://drive.google.com/open?id=0BwrFuQjEH027MWlpX3NaYXJGMDQ)
+[Git Hub Graphs](https://drive.google.com/open?id=0BwrFuQjEH027MWlpX3NaYXJGMDQ)  
 [Burndown Chart](https://drive.google.com/file/d/0BwrFuQjEH027LXlHdFl4b0RNY2M/view?usp=sharing)
 
 ## Sprint 2
@@ -100,7 +100,8 @@ Note: As per Scrum, our planned velocity should be about 12 or 13 because that w
 
 **Scrum Logs:**  
 [Scrum #4 04-10-2017](https://docs.google.com/document/d/1qcKRGnKcmyswHJBoGjWBFX4nccBUXSLiF_6c2wjyARM/edit?usp=sharing)  
-[Scrum #5 04-12-2017](https://docs.google.com/document/d/1yHWlbJ6xKIqLG_lhHKBOp6Ex28bUWPwtaS0xD7lBRVI/edit?usp=sharing)
+[Scrum #5 04-12-2017](https://docs.google.com/document/d/1yHWlbJ6xKIqLG_lhHKBOp6Ex28bUWPwtaS0xD7lBRVI/edit?usp=sharing)  
+[Scrum #6 04-17-2017](https://docs.google.com/document/d/1tXmldGuzZ69PmKWqp3F3P1GVdLxzKMfduwelWBiaxpk/edit?usp=sharing)  
 
 ## Sprint 3
 
