@@ -103,6 +103,20 @@ Note: As per Scrum, our planned velocity should be about 12 or 13 because that w
 [Scrum #5 04-12-2017](https://docs.google.com/document/d/1yHWlbJ6xKIqLG_lhHKBOp6Ex28bUWPwtaS0xD7lBRVI/edit?usp=sharing)  
 [Scrum #6 04-17-2017](https://docs.google.com/document/d/1tXmldGuzZ69PmKWqp3F3P1GVdLxzKMfduwelWBiaxpk/edit?usp=sharing)  
 
+**Sprint Retrospective:**  
+**What should the team start doing?**
+
+The team needs to start actively using Slack everyday and make use of our update channel. We need to communicate with everyday. Commits need to happen on a regular basis. Need to be more respectful, read each other's messages and offer help when bugs arise.
+
+**What should the team stop doing?**
+
+We need to stop scrambling at the Eleventh hour. The Tuesday before the next Sprint should only be devoted to producing artifacts.
+
+**What should the team continue doing?**  
+
+The team should keep up with following practices and using our daily update channel (we need to get back into that habit). We need to be sure that we updated each other about the assets when they aren't getting added on GitHub. 
+
+
 ## Sprint 3
 
 ## Process description
