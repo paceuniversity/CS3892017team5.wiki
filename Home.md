@@ -89,7 +89,7 @@ The team should continue with the Daily Scrums and being honest about what we ac
 Planned Velocity: 13 (17) [See Note]   
 User Stories Planned: 6  
 User Stories Implemented (**Bolded Below**): 4 
-1. US4 - Touch Controls - 4 - Raj
+1. **US4 - Touch Controls - 4 - Raj**
 2. **US6 - Main Menu Scene - 3 - Hayden**
 3. US33 - Placed Objects for Level 1 Gameplay - 3 - Kasey
 4. **US35 - Art for Level 1 Urban Background Scene - 3 - Taline**
