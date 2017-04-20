@@ -117,6 +117,10 @@ We need to stop scrambling at the Eleventh hour. The Tuesday before the next Spr
 
 The team should keep up with following practices and using our daily update channel (we need to get back into that habit). We need to be sure that we updated each other about the assets when they aren't getting added on GitHub. 
 
+**Graphs and Burndown Chart:**  
+**Git Hub Graphs Coming 04/20/16**  
+**Burndown Chart**  
+
 
 ## Sprint 3
 
