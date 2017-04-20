@@ -126,7 +126,7 @@ User Stories Planned: 5
 1. US8 - Pause Menu Scene - 3 - Kasey / Hayden
 2. US11 - NPC Dialogue - 3 - Raj / Kasey
 3. US33 - Placed Objects for Level 1 Gameplay - 3 - Raj / Kasey
-4. US39 - Character, etc. Movement Art & Animation  - 3 - Taline
+4. US39 - Character, etc. Movement Art & Animation  - 4 - Taline
 5. US43 - Test Flight and Developer Signing - 2 - Hayden
 
 ## Process description
