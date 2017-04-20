@@ -88,6 +88,7 @@ The team should continue with the Daily Scrums and being honest about what we ac
 **Sprint Goal:**  
 Planned Velocity: 13 (17) [See Note]   
 User Stories Planned: 6  
+Actual Velocity: 12  
 User Stories Implemented (**Bolded Below**): 4 
 1. **US4 - Touch Controls - 4 - Raj**
 2. **US6 - Main Menu Scene - 3 - Hayden**
@@ -118,6 +119,15 @@ The team should keep up with following practices and using our daily update chan
 
 
 ## Sprint 3
+
+**Sprint Goal:**  
+Planned Velocity: 15  
+User Stories Planned: 5  
+1. US8 - Pause Menu Scene - 3 - Kasey / Hayden
+2. US11 - NPC Dialogue - 3 - Raj / Kasey
+3. US33 - Placed Objects for Level 1 Gameplay - 3 - Raj / Kasey
+4. US39 - Character, etc. Movement Art & Animation  - 3 - Taline
+5. US43 - Test Flight and Developer Signing - 2 - Hayden
 
 ## Process description
 
