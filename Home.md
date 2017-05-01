@@ -7,9 +7,9 @@ Under Construction, Pardon our appearance!!!
 
 ## Team
 (Pictures coming soon)
-* Product Owner:RajKieran Basu rb85990p@pace.edu
-* Scrum Master:Hayden McClure hm50487n@pace.edu
-* Content Manager:Kasey Carratala kc20629p@pace.edu 
+* Product Owner: RajKieran Basu rb85990p@pace.edu
+* Scrum Master: Hayden McClure hm50487n@pace.edu
+* Content Manager: Kasey Carratala kc20629p@pace.edu 
 * Developer: Taline Torossian tt06390n@pace.edu 
 
 ## Description
