@@ -45,11 +45,12 @@ User Stories Implemented: 4
 
 ## Sprint 2
 
-**Sprint Goal:**  
-Planned Velocity: 13 (17) [See Note]   
+**Sprint 2 Summary:**  
+Planned Velocity: 17
 User Stories Planned: 6  
 Actual Velocity: 12  
-User Stories Implemented (**Bolded Below**): 4 
+User Stories Implemented: 4  
+**Click the link above for full details!**
 
 ## Sprint 3
 
