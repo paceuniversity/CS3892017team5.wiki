@@ -1,8 +1,11 @@
-# Sprint Goal
-Planned Velocity: 40   
-User Stories Planned: 13  
-Actual Velocity: 11  
-User Stories Implemented (**Bolded Below**): 4  
+# Sprint 1 Goal
+## Sprint Statistics
+### Planned Velocity: 40   
+### User Stories Planned: 13  
+### Actual Velocity: 11  
+### User Stories Implemented (**Bolded Below**): 4  
+
+## Sprint 1 Plan
 1. US4 - Touch Controls - 4 - Raj
 2. US6 - Main Menu Scene - 3 - Hayden
 3. US14 - Display for Objective - 3 - Hayden
@@ -17,12 +20,14 @@ User Stories Implemented (**Bolded Below**): 4
 12. US37 - Art for Level 1 Selection - 4 - Taline
 13. **US38 - Sound Selection - 2 - Taline**
 
-**Scrum Logs:**  
+# Sprint 1 Artifacts
+
+## Scrum Logs
 [Scrum #1 03-27-2017](https://docs.google.com/document/d/1ZAHkMWkAxRfHRvnoYghf4f2GNCkbC0nF21EhtyC7pXA/edit?usp=sharing)  
 [Scrum #2 03-29-2017](https://docs.google.com/document/d/11vuW0i-iZIZLtiUw_TwnrCidNScPBx-uWJSRJXgHmmc/edit?usp=sharing)  
 [Scrum #3 04-03-2017](https://docs.google.com/document/d/1ms8vMWQRFZGhTdfzOAoT5GK6pWri7_1GIhoWBWjCTnU/edit?usp=sharing)  
 
-**Sprint Retrospective:**  
+## Sprint Retrospective
 **What should the team start doing?**
 
 The team needs to start using GitHub properly and managing branches, code you commit should compile. We need to start communicating better, we should have Slack updates everyday. This is an idea we had at our last Scrum. Starting a channel on Slack for this might help the team focus on these updates.  
@@ -37,10 +42,10 @@ Creating more realistic Sprint goals in choosing the amount of User Stories to b
 
 The team should continue with the Daily Scrums and being honest about what we accomplish. 
 
-**Screenshots and Video:**  
+## Screenshots and Video
 [Sprint 1 Screenshot Folder](https://drive.google.com/open?id=0B7yG0pbguqRHTV9feWdzNExJVVk)  
 [Video of Sprint 1 Demo](https://drive.google.com/open?id=0B9umS0xf4c9gNVZwZGhOX2pEQkE)
 
-**Graphs and Burndown Chart:**  
+## Graphs and Burndown Chart
 [Git Hub Graphs](https://drive.google.com/open?id=0BwrFuQjEH027MWlpX3NaYXJGMDQ)  
 [Burndown Chart](https://drive.google.com/file/d/0BwrFuQjEH027LXlHdFl4b0RNY2M/view?usp=sharing)
