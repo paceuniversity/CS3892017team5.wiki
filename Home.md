@@ -50,40 +50,6 @@ Planned Velocity: 13 (17) [See Note]
 User Stories Planned: 6  
 Actual Velocity: 12  
 User Stories Implemented (**Bolded Below**): 4 
-1. **US4 - Touch Controls - 4 - Raj**
-2. **US6 - Main Menu Scene - 3 - Hayden**
-3. US33 - Placed Objects for Level 1 Gameplay - 3 - Kasey
-4. **US35 - Art for Level 1 Urban Background Scene - 3 - Taline**
-5. **US42 - Working Git Hub Repository - 2 - Hayden et al.**
-6. US43 - Test Flight and Developer Signing - 2 - Hayden
-
-Note: As per Scrum, our planned velocity should be about 12 or 13 because that was the actual velocity for Sprint 1. However, it is 17 due to the introduction of two critical non functional requirements.
-
-**Scrum Logs:**  
-[Scrum #4 04-10-2017](https://docs.google.com/document/d/1qcKRGnKcmyswHJBoGjWBFX4nccBUXSLiF_6c2wjyARM/edit?usp=sharing)  
-[Scrum #5 04-12-2017](https://docs.google.com/document/d/1yHWlbJ6xKIqLG_lhHKBOp6Ex28bUWPwtaS0xD7lBRVI/edit?usp=sharing)  
-[Scrum #6 04-17-2017](https://docs.google.com/document/d/1tXmldGuzZ69PmKWqp3F3P1GVdLxzKMfduwelWBiaxpk/edit?usp=sharing)  
-
-**Sprint Retrospective:**  
-**What should the team start doing?**
-
-The team needs to start actively using Slack everyday and make use of our update channel. We need to communicate with everyday. Commits need to happen on a regular basis. Need to be more respectful, read each other's messages and offer help when bugs arise.
-
-**What should the team stop doing?**
-
-We need to stop scrambling at the Eleventh hour. The Tuesday before the next Sprint should only be devoted to producing artifacts.
-
-**What should the team continue doing?**  
-
-The team should keep up with following practices and using our daily update channel (we need to get back into that habit). We need to be sure that we updated each other about the assets when they aren't getting added on GitHub. 
-
-**Screenshots and Video:**  
-[Sprint 2 Screenshot Folder](https://drive.google.com/open?id=0BwrFuQjEH027WWxLVHBrcDRndjQ)  
-[Sprint 2 Video Demo](https://drive.google.com/open?id=0BwrFuQjEH027bDZWM1ktVFBxUVk)  
-
-**Graphs and Burndown Chart:**  
-Git Hub Graphs Coming 04/20/16  
-[Burndown Chart](https://drive.google.com/open?id=0BwrFuQjEH027aGlqcTNuSk02VmM)
 
 ## Sprint 3
 
