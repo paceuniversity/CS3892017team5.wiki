@@ -1,5 +1,5 @@
 # Sprint 1 Goal
-## Sprint Statistics
+## Sprint 1 Statistics
 ### Planned Velocity: 40   
 ### User Stories Planned: 13  
 ### Actual Velocity: 11  
