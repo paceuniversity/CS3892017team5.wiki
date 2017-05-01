@@ -25,7 +25,7 @@ Note: As per Scrum, our planned velocity should be about 12 or 13 because that w
 ## Sprint Retrospective
 **What should the team start doing?**
 
-The team needs to start actively using Slack everyday and make use of our update channel. We need to communicate with everyday. Commits need to happen on a regular basis. Need to be more respectful, read each other's messages and offer help when bugs arise.
+The team needs to start actively using Slack everyday and make use of our update channel. We need to communicate with each other everyday. Commits need to happen on a regular basis. Need to be more respectful, read each other's messages and offer help when bugs arise.
 
 **What should the team stop doing?**
 
