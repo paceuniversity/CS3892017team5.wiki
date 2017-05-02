@@ -47,7 +47,7 @@ The team should continue with the Daily Scrums and being honest about what we ac
 [Video of Sprint 1 Demo](https://drive.google.com/open?id=0B9umS0xf4c9gNVZwZGhOX2pEQkE)
 
 ## Graphs and Burndown Chart
-**Git Hub Graphs**:
+### Git Hub Graphs:
 ![Sprint 1 Git Hub Graphs](https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Sprint_1_Team_5_Git_Hub_Graphs.png) 
-**Burndown Chart:**
+### Burndown Chart:
 ![Sprint 1 Burndown Chart](https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Sprint_1_Team_5_Burndown_Chart.png)
