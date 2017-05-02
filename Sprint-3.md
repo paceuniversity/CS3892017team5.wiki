@@ -12,7 +12,7 @@
 4. US39 - Character, etc. Movement Art & Animation  - 4 - Taline
 5. US43 - Test Flight and Developer Signing - 2 - Hayden
 
-# Sprint 2 Artifacts
+# Sprint 3 Artifacts
 
 ## Scrum Logs  
 [Scrum #7 04-24-2017](https://drive.google.com/open?id=1RoA1yO4112IfFCM2E7uxBn7w72iK96DPqI7mpFqEpT0)  
