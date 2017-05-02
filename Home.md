@@ -36,21 +36,21 @@ Under Construction, Pardon our appearance!!!
 
 ## [[Sprint 1|Sprint-1]]
 
-**Sprint 1 Summary:**  
+### Sprint 1 Summary: 
 Planned Velocity: 40   
 User Stories Planned: 13  
 Actual Velocity: 11  
 User Stories Implemented: 4  
-**Click the link above for full details!**
+### [[Click the Sprint 1 link for full details!|Sprint-1]]
 
 ## [[Sprint 2|Sprint-2]]
 
-**Sprint 2 Summary:**  
+### Sprint 2 Summary: 
 Planned Velocity: 17  
 User Stories Planned: 6  
 Actual Velocity: 12  
 User Stories Implemented: 4  
-**Click the link above for full details!**
+### [[Click the Sprint 2 link for full details!|Sprint-2]]
 
 ## Sprint 3
 
