@@ -52,7 +52,7 @@ Actual Velocity: 12
 User Stories Implemented: 4  
 ### [[Click the Sprint 2 link for full details!|Sprint-2]]
 
-## Sprint 3
+## [[Sprint 3|Sprint-3]]
 
 **Sprint Goal:**  
 Planned Velocity: 15  
