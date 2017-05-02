@@ -44,9 +44,13 @@ The team should continue with the Daily Scrums and being honest about what we ac
 
 ## Screenshots and Video
 ### Sprint 1 Screenshots
-<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Sprint_1_Team_5_Screenshot_1.png" width="200">  
-<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Sprint_1_Team_5_Screenshot_2.png" width="200">  
-<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Sprint_1_Team_5_Screenshot_3.png" width="200">  
+<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Sprint_1_Team_5_Screenshot_1.png" width="220">  
+<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Sprint_1_Team_5_Screenshot_2.png" width="220">  
+<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Sprint_1_Team_5_Screenshot_3.png" width="220">  
+
+
+<video src="https://github.com/paceuniversity/CS3892017team5/blob/master/WikiMedia/Sprint_1_Team_5_Video_Demo.mov" width="320" height="200" controls preload></video>
+
 
 [Sprint 1 Screenshot Folder](https://drive.google.com/open?id=0B7yG0pbguqRHTV9feWdzNExJVVk)  
 [Video of Sprint 1 Demo](https://drive.google.com/open?id=0B9umS0xf4c9gNVZwZGhOX2pEQkE)
