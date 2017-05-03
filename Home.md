@@ -58,8 +58,8 @@ User Stories Implemented: 4
 ### Sprint 3 Summary:  
 Planned Velocity: 15  
 User Stories Planned: 5  
-Actual Velocity: ?  
-User Stories Implemented: ?  
+Actual Velocity: 15  
+User Stories Implemented: 5  
 ### [[Click the Sprint 3 link for full details!|Sprint-3]]  
 
 ## Process Description
