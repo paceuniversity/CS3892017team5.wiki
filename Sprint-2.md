@@ -43,7 +43,7 @@ The team should keep up with following practices and using our daily update chan
 <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Sprint_2_Team_5_Screenshot_4.jpg" width="190">  
 
 ### Sprint 2 Video Demo
-[Sprint 2 Video Demo](https://drive.google.com/open?id=0BwrFuQjEH027bDZWM1ktVFBxUVk)  
+[![Sprint 2 Video Demo](http://img.youtube.com/vi/GqCHrtodOjI/0.jpg)](http://www.youtube.com/watch?v=GqCHrtodOjI "Sprint 2 Video Demo")
 
 ## Graphs and Burndown Chart
 ### Git Hub Graphs:
