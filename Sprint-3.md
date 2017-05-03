@@ -36,4 +36,5 @@ The team should continue being highly focused on their individual goals and comp
 To be added.
 
 ## Graphs and Burndown Chart
-To be added.
+### Burndown Chart
+![Sprint 3 Burndown Chart](https://raw.githubusercontent.com/paceuniversity/CS3892017team5/hayden/WikiMedia/Sprint_3_Team_5_Burndown_Chart.png)
