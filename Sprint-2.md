@@ -36,9 +36,17 @@ We need to stop scrambling at the Eleventh hour. The Tuesday before the next Spr
 The team should keep up with following practices and using our daily update channel (we need to get back into that habit). We need to be sure that we updated each other about the assets when they aren't getting added on GitHub. 
 
 ## Screenshots and Video
-[Sprint 2 Screenshot Folder](https://drive.google.com/open?id=0BwrFuQjEH027WWxLVHBrcDRndjQ)  
+### Sprint 2 Screenshots
+<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Sprint_2_Team_5_Screenshot_1.jpg" width="190">  
+<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Sprint_2_Team_5_Screenshot_2.jpg" width="190">  
+<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Sprint_2_Team_5_Screenshot_3.jpg" width="190">  
+<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Sprint_2_Team_5_Screenshot_4.jpg" width="190">  
+
+### Sprint 2 Video Demo
 [Sprint 2 Video Demo](https://drive.google.com/open?id=0BwrFuQjEH027bDZWM1ktVFBxUVk)  
 
 ## Graphs and Burndown Chart
-Git Hub Graphs Coming 04/20/16  
-[Burndown Chart](https://drive.google.com/open?id=0BwrFuQjEH027aGlqcTNuSk02VmM)
+### Git Hub Graphs:
+![Sprint 2 Git Hub Graphs](https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Sprint_2_Team_5_Git_Hub_Graphs.png)  
+### Burndown Chart:
+![Sprint 2 Burndown Chart](https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Sprint_2_Team_5_Burndown_Chart.png)
