@@ -22,15 +22,15 @@
 ## Sprint Retrospective
 **What should the team start doing?**
 
-Answer to be added here.
+The team should start testing the app more often and merging the commits on a daily basis. We need to make sure that all team members are kept up to date on changes.
 
 **What should the team stop doing?**
 
-Answer to be added here.
+The team should stop having gaps in communication and being vague when we communicate. We also need to stop arguing about things that should not be changed.
 
 **What should the team continue doing?**  
 
-Answer to be added here. 
+The team should continue being highly focused on their individual goals and completing amazing work. We should keep up with the pace and accomplishing all of our User Stories in future Sprints.
 
 ## Screenshots and Video
 To be added.
