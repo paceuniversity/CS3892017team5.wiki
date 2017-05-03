@@ -5,7 +5,7 @@ Under Construction, Pardon our appearance!!!
 ## App name
 ### Yǔsǎn
 
-##App Icon
+###App Icon
 
 ## Team
 (Pictures coming soon)
