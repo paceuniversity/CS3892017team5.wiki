@@ -6,7 +6,7 @@ Under Construction, Pardon our appearance!!!
 ### Yǔsǎn
 
 ##App Icon
-![](https://drive.google.com/drive/u/0/folders/0B9umS0xf4c9gWHhkeWZPbnluU0k?ths=true)
+(https://drive.google.com/drive/u/0/folders/0B9umS0xf4c9gWHhkeWZPbnluU0k?ths=true)
 
 ## Team
 (Pictures coming soon)
