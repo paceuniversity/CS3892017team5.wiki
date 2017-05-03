@@ -49,10 +49,10 @@ The team should continue with the Daily Scrums and being honest about what we ac
 <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Sprint_1_Team_5_Screenshot_3.png" width="220">  
 
 ### Sprint 1 Video Demo
-[![Sprint 1 Video Demo](http://img.youtube.com/vi/sIs5_qt3tB0/0.jpg)](http://www.youtube.com/watch?v=sIs5_qt3tB0 "Sprint 1 Video Demo")
+[![Sprint 1 Video Demo](https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Sprint_1_Team_5_Video_Demo_Screenshot.png)](http://www.youtube.com/watch?v=sIs5_qt3tB0 "Sprint 1 Video Demo")
 
 ## Graphs and Burndown Chart
-### Git Hub Graphs:
+### Git Hub Graphs
 ![Sprint 1 Git Hub Graphs](https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Sprint_1_Team_5_Git_Hub_Graphs.png)  
-### Burndown Chart:
+### Burndown Chart
 ![Sprint 1 Burndown Chart](https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Sprint_1_Team_5_Burndown_Chart.png)
