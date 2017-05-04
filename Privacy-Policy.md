@@ -1,4 +1,4 @@
-# Privacy Policy (Draft)
+# Yusan Privacy Policy
 At Yusan, we take your privacy very seriously. This Privacy Policy will define what "personal information" and "non personal information" we collect from Yusan and the associated GitHub Wiki, and how that information is used.
 
 ## Personal Information
@@ -19,10 +19,10 @@ We will not sell, trade, rent or disclose any of the personal information you pr
 Your Personal Information is stored offsite in a manner that reasonably protects it from misuse, loss, unauthorized access, modification or disclosure. Please be aware that, although we endeavor provide reasonable security for information we process and maintain, no security system can prevent all potential security breaches.
 
 ## Non-Personal Information
-Yusan and (our wiki) may use APIs from third parties to collect and log anonymous data including, but not limited to, the type of web browser and device you use, your device's unique ID and IP address, and information about the way you use Yusan and (our wiki). This information may be used to analyze and improve Yusan and (our wiki).
+Yusan and the associated GitHub Wiki may use APIs from third parties to collect and log anonymous data including, but not limited to, the type of web browser and device you use, your device's unique ID and IP address, and information about the way you use Yusan and the associated GitHub Wiki. This information may be used to analyze and improve Yusan and the associated GitHub Wiki.
 
 ## Our Third Party Partners
-(needs updated - GitHub)
+[Git Hub Privacy Policy](https://help.github.com/articles/github-privacy-statement/)
 
 ## Changes
 This Privacy Policy may be updated in the future for any reason. The most up-to-date version of this Privacy Policy will be posted on this page. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
