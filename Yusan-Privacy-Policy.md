@@ -1,5 +1,5 @@
 # Privacy Policy (Draft)
-At Yusan, we take your privacy very seriously. This Privacy Policy will define what "personal information" and "non personal information" we collect from Yusan and (our wiki), and how that information is used.
+At Yusan, we take your privacy very seriously. This Privacy Policy will define what "personal information" and "non personal information" we collect from Yusan and the associated GitHub Wiki, and how that information is used.
 
 ## Personal Information
 "Personal Information" is any information that identifies you as an individual. We may collect your name and email address when you register on one of our websites. If you contact us directly for any reason, we may keep a copy of that correspondence.
@@ -10,7 +10,7 @@ Sensitive information is defined in the US Privacy Act (1974) to include informa
 We will not attempt to collect any sensitive information.
 
 ## Children
-We do not knowingly solicit data from or market to children under the age of 13. If a parent or guardian becomes aware that his or her child has provided us with personal information without their consent, he or she should contact us at <will add>. We will delete such information from our files within a reasonable time.
+We do not knowingly solicit data from or market to children under the age of 13. If a parent or guardian becomes aware that his or her child has provided us with personal information without their consent, he or she should contact us. We will delete such information from our files within a reasonable time.
 
 ## Disclosure
 We will not sell, trade, rent or disclose any of the personal information you provide to us without your prior consent, except where required or allowable by law.
