@@ -7,7 +7,10 @@ Under Construction, Pardon our appearance!!!
 
 
 ## Team
-(Pictures coming soon)
+![Development Team](https://github.com/paceuniversity/CS3892017team5/blob/master/WikiMedia/389_Group_Photo_Enhanced.jpg)
+<img src = "https://github.com/paceuniversity/CS3892017team5/blob/master/WikiMedia/389_Group_Photo_Enhanced.jpg" width="390">
+
+Pictured above (from left to right):
 * Product Owner: RajKieran Basu rb85990p@pace.edu
 * Scrum Master: Hayden McClure hm50487n@pace.edu
 * Content Manager: Kasey Carratala kc20629p@pace.edu 
