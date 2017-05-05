@@ -34,11 +34,10 @@ The team should continue being highly focused on their individual goals and comp
 
 ## Screenshots and Video
 ### Sprint 3 Screenshots
-<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/hayden/WikiMedia/Sprint_3_Team_5_Screenshot_1.jpg" width="140">  
-<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/hayden/WikiMedia/Sprint_3_Team_5_Screenshot_2.jpg" width="140">  
-<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/hayden/WikiMedia/Sprint_3_Team_5_Screenshot_3.jpg" width="140">  
-<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/hayden/WikiMedia/Sprint_3_Team_5_Screenshot_4.jpg" width="140"> 
-<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/hayden/WikiMedia/Sprint_3_Team_5_Screenshot_5.jpg" width="140"> 
+<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/hayden/WikiMedia/Sprint_3_Team_5_Screenshot_1.jpg" width="170">  
+<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/hayden/WikiMedia/Sprint_3_Team_5_Screenshot_2.jpg" width="170">  
+<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/hayden/WikiMedia/Sprint_3_Team_5_Screenshot_4.jpg" width="170"> 
+<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/hayden/WikiMedia/Sprint_3_Team_5_Screenshot_5.jpg" width="170"> 
 
 ## Graphs and Burndown Chart
 ### Burndown Chart
