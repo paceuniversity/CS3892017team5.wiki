@@ -33,7 +33,12 @@ The team should stop having gaps in communication and being vague when we commun
 The team should continue being highly focused on their individual goals and completing amazing work. We should keep up with the pace and accomplishing all of our User Stories in future Sprints.
 
 ## Screenshots and Video
-To be added.
+### Sprint 3 Screenshots
+<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/hayden/WikiMedia/Sprint_3_Team_5_Screenshot_1.jpg" width="170">  
+<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/hayden/WikiMedia/Sprint_3_Team_5_Screenshot_2.jpg" width="170">  
+<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/hayden/WikiMedia/Sprint_3_Team_5_Screenshot_3.jpg" width="170">  
+<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/hayden/WikiMedia/Sprint_3_Team_5_Screenshot_4.jpg" width="170"> 
+<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/hayden/WikiMedia/Sprint_3_Team_5_Screenshot_5.jpg" width="170"> 
 
 ## Graphs and Burndown Chart
 ### Burndown Chart
