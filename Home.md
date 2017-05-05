@@ -7,8 +7,8 @@ Under Construction, Pardon our appearance!!!
 
 
 ## Team
-![Development Team](https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/389_Group_Photo_Enhanced.jpg)
-<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/3899_Group_Photo_Enhanced.jpg" width="390">
+![Development Team](https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/3899_Group_Photo_Enhanced.jpg)
+<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/389_Group_Photo_Enhanced.jpg" width="500">
 
 Pictured above (from left to right):
 
