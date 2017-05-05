@@ -7,14 +7,15 @@ Under Construction, Pardon our appearance!!!
 
 
 ## Team
-![Development Team](https://github.com/paceuniversity/CS3892017team5/blob/master/WikiMedia/389_Group_Photo_Enhanced.jpg)
-<img src = "https://github.com/paceuniversity/CS3892017team5/blob/master/WikiMedia/389_Group_Photo_Enhanced.jpg" width="390">
+![Development Team](https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/389_Group_Photo_Enhanced.jpg)
+<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/3899_Group_Photo_Enhanced.jpg" width="390">
 
 Pictured above (from left to right):
-* Product Owner: RajKieran Basu rb85990p@pace.edu
+
 * Scrum Master: Hayden McClure hm50487n@pace.edu
-* Content Manager: Kasey Carratala kc20629p@pace.edu 
 * Developer: Taline Torossian tt06390n@pace.edu 
+* Product Owner: RajKieran Basu rb85990p@pace.edu
+* Content Manager: Kasey Carratala kc20629p@pace.edu 
 
 ## Description
 Yusan is a storytelling / exploration game for iOS, which incorporates aspects of Chinese history and culture into its narrative. It is a 2D platformer which follows the events that transpired in 2014-2015 in Hong Kong; when mass protests were being held against the Chinese government.
