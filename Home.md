@@ -73,10 +73,18 @@ User Stories Implemented: 5
 
 * Slack
 * Skype
-* Google Drive
+* iMessage (SMS)
 
 ## Tools
 * XCode
+* Test Flight
+* QuickTime Player
 * GitHub
+* Google Drive
+* Bit.ly
+* Proto.io
+* Adobe Photoshop
+* Adobe Illustrator
+* MakeAppIcon
 
 ## [[Privacy Policy|Privacy-Policy]]
