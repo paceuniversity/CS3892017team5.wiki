@@ -94,7 +94,7 @@ User Stories Implemented: 5
 | <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/GitHubOctocat.png" width="256"> | <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/QuickTime.png" width="256"> |  <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/YouTube.png" width="256"> |
 | **Google Drive** | **Bit.ly** | **Proto.io** |
 | <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/GoogleDrive.png" width="256"> | <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Bitly.png" width="256"> |  <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Protoio.png" width="256"> |
-| **Adobe Photoshop* | **Adobe Illustrator** | **MakeAppIcon** |
+| **Adobe Photoshop** | **Adobe Illustrator** | **MakeAppIcon** |
 | <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Photoshop.png" width="256"> | <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Illustrator.png" width="256"> |  <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/MakeAppIcon.png" width="256"> |
 
 ## [[Privacy Policy|Privacy-Policy]]
