@@ -39,6 +39,11 @@ The team should continue being highly focused on their individual goals and comp
 <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Sprint_3_Team_5_Screenshot_4.jpg" width="170"> 
 <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Sprint_3_Team_5_Screenshot_5.jpg" width="170"> 
 
+### Sprint 3 Video Demo
+[![Sprint 3 Video Demo](https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Sprint_3_Team_5_Video_Demo_Screenshot.png)](http://www.youtube.com/watch?v=SKEldk_ne-w "Sprint 3 Video Demo")
+
 ## Graphs and Burndown Chart
+### Git Hub Graphs
+![Sprint 3 Git Hub Graphs](https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Sprint_3_Team_5_Git_Hub_Graphs.png)  
 ### Burndown Chart
 ![Sprint 3 Burndown Chart](https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Sprint_3_Team_5_Burndown_Chart.png)
