@@ -10,7 +10,7 @@ Under Construction, Pardon our appearance!!!
 <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Poster.jpg" width="512">
 
 ## Team
-<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/389_Group_Photo_Enhanced.jpg" width="500">
+<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/389_Group_Photo_Enhanced.jpg" width="512">
 
 **Pictured above (from left to right):**
 
@@ -76,9 +76,9 @@ User Stories Implemented: 5
 
 ## Communications
 
-* Slack
-* Skype
-* iMessage (SMS)
+| Slack | Skype | iMessage (SMS) |
+| --- | --- | --- |
+| <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Slack.png"> | <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Skype.png"> |  <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/iMessage.png"> |
 
 ## Tools
 * XCode
