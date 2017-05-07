@@ -4,7 +4,10 @@ Under Construction, Pardon our appearance!!!
 
 ## App Name
 ### Yusan
+<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/AppIcon3x.png" width="256">
 
+### Poster
+<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Poster.jpg" width="512">
 
 ## Team
 <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/389_Group_Photo_Enhanced.jpg" width="500">
