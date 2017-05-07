@@ -22,9 +22,15 @@ Under Construction, Pardon our appearance!!!
 | Kasey Carratala | Content Manager | kc20629p@pace.edu |
 
 ## Description
+### Overview
 Yusan is a storytelling / exploration game for iOS, which incorporates aspects of Chinese history and culture into its narrative. It is a 2D platformer which follows the events that transpired in 2014-2015 in Hong Kong; when mass protests were being held against the Chinese government.
 
 During this time, known as the Umbrella Movement, many young people within China engaged in fierce political activism, and yet people outside of China still carry misconceptions about the state of Chinese politics. This game attempts to educate the player according to our telling of the Movement, while keeping the experience fun and compelling.
+
+### Screenshots
+See this Sprint 3 screenshot, updated ones coming soon:
+
+<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Sprint_3_Team_5_Screenshot_3.jpg" width="170"> 
 
 ## Idea Proposal
 
