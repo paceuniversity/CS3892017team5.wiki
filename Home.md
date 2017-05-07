@@ -78,18 +78,18 @@ User Stories Implemented: 5
 
 | Slack | Skype | iMessage (SMS) |
 | --- | --- | --- |
-| <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Slack.png"> | <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Skype.png"> |  <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/iMessage.png"> |
+| <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Slack.png" width="256"> | <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Skype.png" width="256"> |  <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/iMessage.png"  width="256"> |
 
 ## Tools
-* XCode
-* Test Flight
-* QuickTime Player
-* GitHub
-* Google Drive
-* Bit.ly
-* Proto.io
-* Adobe Photoshop
-* Adobe Illustrator
-* MakeAppIcon
+| XCode | Test Flight | Swift |
+| :---: | :---: | :---: |
+| <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/XCode.png" width="256"> | <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/TestFlight.png" width="256"> |  <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Swift.png" width="256"> |
+| **Git Hub** | **QuickTime Player** | **You Tube** |
+| <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/GitHubOctocat.png" width="256"> | <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/QuickTime.png" width="256"> |  <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/YouTube.png" width="256"> |
+| **Google Drive** | **Bit.ly** | **Proto.io** |
+| <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/GoogleDrive.png" width="256"> | <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Bitly.png" width="256"> |  <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Protoio.png" width="256"> |
+| **Adobe Photoshop* | **Adobe Illustrator** | **MakeAppIcon** |
+| <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Photoshop.png" width="256"> | <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Illustrator.png" width="256"> |  <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/MakeAppIcon.png" width="256"> |
 
 ## [[Privacy Policy|Privacy-Policy]]
+Click the above link for information about our Privacy Policy, a requirement to having the App on the Apple App Store.
