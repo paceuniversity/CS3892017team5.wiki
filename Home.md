@@ -41,7 +41,7 @@ Click the link above to view our [idea proposal document](https://docs.google.co
 
 ## [Calendar](https://calendar.google.com/calendar/embed?src=9u0drlavga9hcdbi91q3opo59k%40group.calendar.google.com&ctz=America/New_York)
 
-Click the image below or the link above to view the Google calendar of deadline we adhered to while working on this project.
+Click the image below or the link above to view the Google calendar of deadlines we adhered to while working on this project.
 
 [<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Calendar.png" width="512">](https://calendar.google.com/calendar/embed?src=9u0drlavga9hcdbi91q3opo59k%40group.calendar.google.com&ctz=America/New_York "View this Calendar on Google")
 
