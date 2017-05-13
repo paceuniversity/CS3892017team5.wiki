@@ -81,7 +81,10 @@ Actual Velocity: 15
 User Stories Implemented: 5  
 ### [[Click the Sprint 3 link for full details!|Sprint-3]]  
 
-## Final Presentation
+## [Final Presentation](https://drive.google.com/open?id=1LKx0fR5NqElbDx9q9GhAB3-LS2kYceiOT7BtV0t8kck)
+Click the image below or the link above to view our final presentation on Google Slides. We presented on May 08, 2017.
+
+[<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Presentation_Thumbnail_Alt.png" width="2512">](https://drive.google.com/open?id=1LKx0fR5NqElbDx9q9GhAB3-LS2kYceiOT7BtV0t8kck "View this Presentation on Google Slides")
 
 ## Process Description
 We used Agile and Scrum methodologies to produce this game in a six week time frame, Dr. Scharff was our process coach.
