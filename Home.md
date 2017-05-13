@@ -81,7 +81,18 @@ Actual Velocity: 15
 User Stories Implemented: 5  
 ### [[Click the Sprint 3 link for full details!|Sprint-3]]  
 
+## Final Presentation
+
 ## Process Description
+We used Agile and Scrum methodologies to produce this game in a six week time frame, Dr. Scharff was our process coach.
+![Agile NYC](https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Agile.png)
+### Process Resources
+[XP Game](http://www.agilebelgium.be/xpgame/)  
+[Scrum Primer](http://www.scrumprimer.org/)  
+[Pair Programming](https://collaboration.csc.ncsu.edu/laurie/Papers/Kindergarten.PDF)  
+### Process Reflection
+We learned a great deal from this process checkout our linked [reflection](https://drive.google.com/open?id=1JEI-oX3mBx5sOgTKYJJA-E4PPrxmsT8W-Wds6WwAs9w) document.
+
 
 ## Communications
 
