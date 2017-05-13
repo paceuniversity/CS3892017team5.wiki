@@ -37,7 +37,7 @@ These screenshots represent our accomplishments in the six week time frame of CS
 
 ## Idea Proposal
 
-[Idea Proposal](https://docs.google.com/document/d/1erlk9jA2AWh9ZWWyJeJJnGDoA1o7L0okpPSE8d8TlZ0/edit?usp=sharing)
+Check out our linked [Idea Proposal document](https://docs.google.com/document/d/1erlk9jA2AWh9ZWWyJeJJnGDoA1o7L0okpPSE8d8TlZ0/edit?usp=sharing).
 
 ## Calendar
 
@@ -85,14 +85,15 @@ User Stories Implemented: 5
 
 ## Process Description
 We used Agile and Scrum methodologies to produce this game in a six week time frame, Dr. Scharff was our process coach.
-![Agile NYC](https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Agile.png)
+
+<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Agile.png" width="330">  
+
 ### Process Resources
 [XP Game](http://www.agilebelgium.be/xpgame/)  
 [Scrum Primer](http://www.scrumprimer.org/)  
 [Pair Programming](https://collaboration.csc.ncsu.edu/laurie/Papers/Kindergarten.PDF)  
 ### Process Reflection
-We learned a great deal from this process checkout our linked [reflection](https://drive.google.com/open?id=1JEI-oX3mBx5sOgTKYJJA-E4PPrxmsT8W-Wds6WwAs9w) document.
-
+We learned a great deal from this process, checkout our linked [reflection document](https://drive.google.com/open?id=1JEI-oX3mBx5sOgTKYJJA-E4PPrxmsT8W-Wds6WwAs9w).
 
 ## Communications
 
