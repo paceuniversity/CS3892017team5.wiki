@@ -11,5 +11,15 @@ Click the link above to view our [game story document](https://drive.google.com/
 
 # Game Art Assets
 
+The game art assets primarily constitute all of our in app content. We made all of this content specifically for this game.
+
 ## Hong Kong Background
+
+The Hong Kong Skyline Background frames our game scene:
+
+<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Background.png">
+
 ## Character Art
+This simplified character design is our main protagonist:
+
+<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Character.png" width="250">
