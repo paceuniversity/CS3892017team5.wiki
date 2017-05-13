@@ -45,10 +45,14 @@ Click the image below or the link above to view the Google calendar of deadlines
 
 [<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Calendar.png" width="512">](https://calendar.google.com/calendar/embed?src=9u0drlavga9hcdbi91q3opo59k%40group.calendar.google.com&ctz=America/New_York "View this Calendar on Google")
 
-## Product Backlog
+## [Product Backlog](https://docs.google.com/spreadsheets/d/1plbCSzkC4GEARhqnv5hMnkXt5a-XdffuRg6srmeXPC8/edit?usp=sharing)
 
-[Design Requirements](https://docs.google.com/document/d/1jsSpP49GdB0ypstANuYpjcLCLWMJ2b3lHC0sDuSyn4k/edit?usp=sharing)  
-[Product Backlog](https://docs.google.com/spreadsheets/d/1plbCSzkC4GEARhqnv5hMnkXt5a-XdffuRg6srmeXPC8/edit?usp=sharing)
+### [Requirements Discovery](https://docs.google.com/document/d/1jsSpP49GdB0ypstANuYpjcLCLWMJ2b3lHC0sDuSyn4k/edit?usp=sharing)
+Click the link above to view our [requirements discovery document](https://docs.google.com/document/d/1jsSpP49GdB0ypstANuYpjcLCLWMJ2b3lHC0sDuSyn4k/edit?usp=sharing). Writing requirements is not easy so we had to do some requirements engineering before beginning the product backlog. 
+### [Product Backlog](https://docs.google.com/spreadsheets/d/1plbCSzkC4GEARhqnv5hMnkXt5a-XdffuRg6srmeXPC8/edit?usp=sharing)
+Click the image below or the link above to view our ever evolving product backlog on Google Sheets.
+
+[<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Backlog.png">](https://docs.google.com/spreadsheets/d/1plbCSzkC4GEARhqnv5hMnkXt5a-XdffuRg6srmeXPC8/edit?usp=sharing "View this Spreadsheet on Google Sheets")
 
 ## Architecture & Design
 
