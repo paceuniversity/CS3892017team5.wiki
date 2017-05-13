@@ -20,6 +20,6 @@ The Hong Kong Skyline Background frames our game scene:
 <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Background.png">
 
 ## Character Art
-This simplified character design is our main protagonist:
+This simplified character design represents our main protagonist:
 
 <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Character.png" width="250">
