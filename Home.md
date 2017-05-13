@@ -1,7 +1,5 @@
 # Welcome to the CS 389 2017 Team5 Wiki!
 
-Under Construction, Pardon our appearance!!!
-
 ## App Name
 ### Yusan
 <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/AppIcon3x.png" width="256">
@@ -54,11 +52,17 @@ Click the image below or the link above to view our ever evolving product backlo
 
 [<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Backlog.png">](https://docs.google.com/spreadsheets/d/1plbCSzkC4GEARhqnv5hMnkXt5a-XdffuRg6srmeXPC8/edit?usp=sharing "View this Spreadsheet on Google Sheets")
 
-## Architecture & Design
+## [[Architecture and Design|Architecture-and-Design]]
 
-[Architecture & Design First Sketch](https://drive.google.com/file/d/0BwrFuQjEH027ZHY4U0pKakxPNFk/view?usp=sharing)
+Click the image below or the link above to view our Wiki page detailing the design of our system and the sketches we made.
 
-## Content
+[<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/DesignFinal.png" width="512">](https://github.com/paceuniversity/CS3892017team5/wiki/Architecture-and-Design "View more Architecture Diagrams Here")
+
+## [[Content|Content]]
+
+Click the image below or the link above to view our Wiki page detailing all the content needed for the story and art assets in our application.
+
+[<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Background.png" width="">](https://github.com/paceuniversity/CS3892017team5/wiki/Content "View more App Content Here")
 
 ## [[Sprint 1|Sprint-1]]
 
