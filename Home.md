@@ -39,9 +39,11 @@ These screenshots represent our accomplishments in the six week time frame of CS
 
 Check out our linked [Idea Proposal document](https://docs.google.com/document/d/1erlk9jA2AWh9ZWWyJeJJnGDoA1o7L0okpPSE8d8TlZ0/edit?usp=sharing).
 
-## Calendar
+## [Calendar](https://calendar.google.com/calendar/embed?src=9u0drlavga9hcdbi91q3opo59k%40group.calendar.google.com&ctz=America/New_York)
 
-[Calendar](https://calendar.google.com/calendar/embed?src=9u0drlavga9hcdbi91q3opo59k%40group.calendar.google.com&ctz=America/New_York)
+Click the image below or the link above to view the Google calendar of deadline we adhered to while working on this project.
+
+[<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Calendar.png" width="512">](https://calendar.google.com/calendar/embed?src=9u0drlavga9hcdbi91q3opo59k%40group.calendar.google.com&ctz=America/New_York "View this Calendar on Google")
 
 ## Product Backlog
 
@@ -84,7 +86,7 @@ User Stories Implemented: 5
 ## [Final Presentation](https://drive.google.com/open?id=1LKx0fR5NqElbDx9q9GhAB3-LS2kYceiOT7BtV0t8kck)
 Click the image below or the link above to view our final presentation on Google Slides. We presented on May 08, 2017.
 
-[<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Presentation_Thumbnail_Alt.png" width="2512">](https://drive.google.com/open?id=1LKx0fR5NqElbDx9q9GhAB3-LS2kYceiOT7BtV0t8kck "View this Presentation on Google Slides")
+[<img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Presentation_Thumbnail_Alt.png">](https://drive.google.com/open?id=1LKx0fR5NqElbDx9q9GhAB3-LS2kYceiOT7BtV0t8kck "View this Presentation on Google Slides")
 
 ## Process Description
 We used Agile and Scrum methodologies to produce this game in a six week time frame, Dr. Scharff was our process coach.
