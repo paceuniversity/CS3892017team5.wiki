@@ -35,9 +35,9 @@ These screenshots represent our accomplishments in the six week time frame of CS
 <img src = "https://raw.githubusercontent.com/paceuniversity/CS3892017team5/master/WikiMedia/Yusan_Screenshot_3.jpg" width="230"> 
 
 
-## Idea Proposal
+## [Idea Proposal](https://docs.google.com/document/d/1erlk9jA2AWh9ZWWyJeJJnGDoA1o7L0okpPSE8d8TlZ0/edit?usp=sharing)
 
-Check out our linked [Idea Proposal document](https://docs.google.com/document/d/1erlk9jA2AWh9ZWWyJeJJnGDoA1o7L0okpPSE8d8TlZ0/edit?usp=sharing).
+Click the link above to view our [idea proposal document](https://docs.google.com/document/d/1erlk9jA2AWh9ZWWyJeJJnGDoA1o7L0okpPSE8d8TlZ0/edit?usp=sharing), we have come a long way since this initial brainstorming session.
 
 ## [Calendar](https://calendar.google.com/calendar/embed?src=9u0drlavga9hcdbi91q3opo59k%40group.calendar.google.com&ctz=America/New_York)
 
@@ -97,8 +97,8 @@ We used Agile and Scrum methodologies to produce this game in a six week time fr
 [XP Game](http://www.agilebelgium.be/xpgame/)  
 [Scrum Primer](http://www.scrumprimer.org/)  
 [Pair Programming](https://collaboration.csc.ncsu.edu/laurie/Papers/Kindergarten.PDF)  
-### Process Reflection
-We learned a great deal from this process, checkout our linked [reflection document](https://drive.google.com/open?id=1JEI-oX3mBx5sOgTKYJJA-E4PPrxmsT8W-Wds6WwAs9w).
+### [Process Reflection](https://drive.google.com/open?id=1JEI-oX3mBx5sOgTKYJJA-E4PPrxmsT8W-Wds6WwAs9w)
+We learned a great deal from this process, click the link above to view our full [process reflection document](https://drive.google.com/open?id=1JEI-oX3mBx5sOgTKYJJA-E4PPrxmsT8W-Wds6WwAs9w).
 
 ## Communications
 
